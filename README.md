@@ -10,9 +10,9 @@ An end-to-end data analytics project using **Python, MySQL, and Power BI** to ex
 - Power BI
 
 ### 📊 Dashboards
-**Business Overview**
-**Sales & Customer Analysis**
-**Shipping & Operations Performance**
+- Business Overview
+- Sales & Customer Analysis
+- Shipping & Operations Performance
 
 ### 📂 Project Files
 - `Python/` – Data cleaning and analysis
